@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Seven Moles of Oaxaca - Oaxaca Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="moles-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="comal-loader">
+            <div class="fire-embers"></div>
+            <svg class="logo-svg" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="80" stroke="#D4AF37" stroke-width="3" fill="none" class="logo-ring"/>
+                <text x="100" y="110" text-anchor="middle" fill="#D4AF37" font-size="40" font-family="Cinzel" font-weight="700">OAXACA</text>
+            </svg>
+        </div>
+        <p class="loader-text">Blending traditional moles...</p>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="oaxLogo-removebg-preview.png" alt="Oaxaca Restaurant Logo">
+      <div class="logo-bg"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="moles.html">Seven Moles</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="index.html#story">Our Story</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <section class="moles-hero">
+        <div class="moles-hero-bg"></div>
+        <div class="moles-hero-content">
+            <span class="moles-subtitle reveal-up">La Tradici\u00f3n Oaxaque\u00f1a</span>
+            <h1 class="reveal-up">The Seven Moles</h1>
+            <p class="moles-hero-desc reveal-up">
+                Seven colors. Seven flavors. Seven generations of perfection.
+                Each one a masterpiece of indigenous wisdom and Spanish influence.
+                Each one requires 20+ ingredients and hours of patient labor.
+            </p>
+        </div>
+        <div class="moles-scroll-indicator">
+            <span>Discover the legends</span>
+            <div class="scroll-arrow">â</div>
+        </div>
+    </section>
+
+    <main class="moles-container">
+        <!-- Interactive Mole Wheel -->
+        <section class="mole-wheel-section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-subtitle">Our Heritage</span>
+                    <h2>Choose Your Mole Journey</h2>
+                    <p class="section-description">
+                        Click on each mole to learn its story, ingredients, and secrets.
+                    </p>
+                </div>
+
+                <div class="mole-wheel">
+                    <div class="wheel-center">
+                        <div class="wheel-title">Seven Moles</div>
+                        <div class="wheel-subtitle">Oaxaca</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="negro" style="--angle: 0deg;">
+                        <div class="segment-color" style="background: var(--mole-negro);"></div>
+                        <div class="segment-label">Negro</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="rojo" style="--angle: 51deg;">
+                        <div class="segment-color" style="background: var(--mole-rojo);"></div>
+                        <div class="segment-label">Rojo</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="coloradito" style="--angle: 102deg;">
+                        <div class="segment-color" style="background: var(--mole-coloradito);"></div>
+                        <div class="segment-label">Coloradito</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="amarillo" style="--angle: 153deg;">
+                        <div class="segment-color" style="background: var(--mole-amarillo);"></div>
+                        <div class="segment-label">Amarillo</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="chichilo" style="--angle: 204deg;">
+                        <div class="segment-color" style="background: var(--mole-chichilo);"></div>
+                        <div class="segment-label">Chichilo</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="verde" style="--angle: 255deg;">
+                        <div class="segment-color" style="background: var(--mole-verde);"></div>
+                        <div class="segment-label">Verde</div>
+                    </div>
+                    <div class="wheel-segment" data-mole="ambar" style="--angle: 306deg;">
+                        <div class="segment-color" style="background: var(--mole-ambar);"></div>
+                        <div class="segment-label">Ambar</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mole Details Cards -->
+        <section class="mole-details">
+            <div class="container">
+                <!-- Mole Negro -->
+                <div class="mole-detail-card reveal-up" id="mole-negro">
+                    <div class="mole-detail-header nero-bg">
+                        <div class="mole-number">01</div>
+                        <h2 class="mole-name">Mole Negro</h2>
+                        <span class="mole-tag">The King of Moles</span>
+                        <img src="mole-enchiladas.jpg" alt="Mole Negro" class="mole-image">
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>Mole negro is the crown jewel of Oaxacan cuisine. Its deep, almost black color comes from the chilhuacle negro chile and hours of careful charring. This mole was originally created for special celebrations and festivals - when the family gathered, when life demanded its finest expression. We roast 15 different ingredients separately before combining them, then stir the mole for 6 hours until it whispers when it simmers.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Chilhuacle Negro</span>
+                                <span class="ingredient-tag">Chocolate</span>
+                                <span class="ingredient-tag">Cinnamon</span>
+                                <span class="ingredient-tag">Cloves</span>
+                                <span class="ingredient-tag">Almonds</span>
+                                <span class="ingredient-tag">Sesame Seeds</span>
+                                <span class="ingredient-tag">Plantain</span>
+                                <span class="ingredient-tag">Tomatillos</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Roasted chicken or pork, Mexican rice, black beans, hand-made corn tortillas, and a sprinkle of sesame seeds.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 50%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 70%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Rojo -->
+                <div class="mole-detail-card reveal-up" id="mole-rojo">
+                    <div class="mole-detail-header rojo-bg">
+                        <div class="mole-number">02</div>
+                        <h2 class="mole-name">Mole Rojo</h2>
+                        <span class="mole-tag">The Daily Tradition</span>
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>While mole negro graces our celebrations, mole rojo is the heart of everyday Oaxacan life. Its deep red hue comes from guajillo and anchor chiles, roasted until they release their soul. This is the mole of Sunday family dinners, of guests you love but don't need to impress, of comfort worn like a familiar blanket. The secret is in the toasting - each seed, each spice, toasted just enough to wake up its spirit.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Guajillo Chile</span>
+                                <span class="ingredient-tag">Ancho Chile</span>
+                                <span class="ingredient-tag">Tomato</span>
+                                <span class="ingredient-tag">Onion</span>
+                                <span class="ingredient-tag">Garlic</span>
+                                <span class="ingredient-tag">Pepitas</span>
+                                <span class="ingredient-tag">Cumin</span>
+                                <span class="ingredient-tag">Mexican Chocolate</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Chicken thighs or pork shoulder, red rice, pinto beans, warm tortillas, and diced white onion.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 60%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 45%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Coloradito -->
+                <div class="mole-detail-card reveal-up" id="mole-coloradito">
+                    <div class="mole-detail-header coloradito-bg">
+                        <div class="mole-number">03</div>
+                        <h2 class="mole-name">Mole Coloradito</h2>
+                        <span class="mole-tag">The Golden Bridge</span>
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>Coloradito means "little red one" but don't let the diminutive fool you. This mole is a golden bridge between the intense complexity of negro and the straightforward warmth of rojo. Its caramel-orange color comes from carefully controlled roasting of the chiles and a touch of corn masa for body. We make this when we want to show someone Oaxacan flavor without overwhelming - it's the mole of gentle introductions.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Chilhuacle Rojo</span>
+                                <span class="ingredient-tag">Pasilla</span>
+                                <span class="ingredient-tag">Corn Masa</span>
+                                <span class="ingredient-tag">Almonds</span>
+                                <span class="ingredient-tag">Raisins</span>
+                                <span class="ingredient-tag">Cloves</span>
+                                <span class="ingredient-tag">Black Pepper</span>
+                                <span class="ingredient-tag">Aguaje</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Enchiladas, chicken, or pork, with arroz rojo, and garnished with fried plantains and sesame seeds.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 40%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 80%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Amarillo -->
+                <div class="mole-detail-card reveal-up" id="mole-amarillo">
+                    <div class="mole-detail-header amarillo-bg">
+                        <div class="mole-number">04</div>
+                        <h2 class="mole-name">Mole Amarillo</h2>
+                        <span class="mole-tag">Mountain Herb Magic</span>
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>Mole amarillo is the taste of Oaxacan mountains. Its sunny yellow comes from the chilhuacle amarillo chile and a special herb called hierba santa that grows only in these highlands. This mole is often served with escamoles (ant larvae) in traditional markets, but we pair it with chicken or beef. The flavor is earthy and mysterious - like walking through a forest after rain. It's the mole that reminds us why Oaxaca deserves its reputation as Mexico's culinary capital.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Chilhuacle Amarillo</span>
+                                <span class="ingredient-tag">Hierba Santa</span>
+                                <span class="ingredient-tag">Cilantro Root</span>
+                                <span class="ingredient-tag">Tomatillos</span>
+                                <span class="ingredient-tag">Chiles Tepejilote</span>
+                                <span class="ingredient-tag">Pumpkin Seeds</span>
+                                <span class="ingredient-tag">Chicharr\u00f3n</span>
+                                <span class="ingredient-tag">Epazote</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Beef chalupa or chicken, with beans and rice, garnished with fresh cilantro and diced onion.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 55%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 35%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Chichilo -->
+                <div class="mole-detail-card reveal-up" id="mole-chichilo">
+                    <div class="mole-detail-header chichilo-bg">
+                        <div class="mole-number">05</div>
+                        <h2 class="mole-name">Mole Chichilo</h2>
+                        <span class="mole-tag">The Smoky Mystery</span>
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>Mole chichilo is the most unusual of the seven. Its dark purple-brown color and smoky flavor come from chiles that are not just roasted but smoked over open wood fires. This is peasant food elevated to art - the recipe was preserved by families who understood that transformation happens in the struggle. We make small batches because the process is so labor intensive, but those who discover it become loyal devotees.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Chilhuacle Negro</span>
+                                <span class="ingredient-tag">Pasilla</span>
+                                <span class="ingredient-tag">Chipotle</span>
+                                <span class="ingredient-tag">Achiote</span>
+                                <span class="ingredient-tag">Tomato</span>
+                                <span class="ingredient-tag">Cocoa</span>
+                                <span class="ingredient-tag">Cinnamon</span>
+                                <span class="ingredient-tag">Isle\u00f1o Chile</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Lamb or pork, with black beans and rice, garnished with avocado slices and crema.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 70%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 30%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Verde -->
+                <div class="mole-detail-card reveal-up" id="mole-verde">
+                    <div class="mole-detail-header verde-bg">
+                        <div class="mole-number">06</div>
+                        <h2 class="mole-name">Mole Verde</h2>
+                        <span class="mole-tag">Garden Fresh</span>
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>Mole verde is Oaxaca's garden in a bowl. While other moles rely on dried chiles, this one celebrates fresh ones - mild serranos and jalape\u00f1os blended with herbs picked that morning. Pumpkin seeds give it body and nuttiness, tomatoes add brightness. This mole was originally made in spring when the gardens were abundant, but we make it year-round so you don't have to wait. It's the most approachable mole - fresh, vibrant, and full of life.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Pumpkin Seeds</span>
+                                <span class="ingredient-tag">Tomatillos</span>
+                                <span class="ingredient-tag">Jalape\u00f1o</span>
+                                <span class="ingredient-tag">Cilantro</span>
+                                <span class="ingredient-tag">Epazote</span>
+                                <span class="ingredient-tag">Aguililla Herb</span>
+                                <span class="ingredient-tag">Spinach</span>
+                                <span class="ingredient-tag">Serrano Pepper</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Chicken or pork, often over nopales (cactus pads), with rice and beans, garnished with fresh herbs.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 45%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 40%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole Ambar -->
+                <div class="mole-detail-card reveal-up" id="mole-ambar">
+                    <div class="mole-detail-header ambar-bg">
+                        <div class="mole-number">07</div>
+                        <h2 class="mole-name">Mole Ambar</h2>
+                        <span class="mole-tag">The Sweet Guardian</span>
+                    </div>
+                    <div class="mole-detail-body">
+                        <div class="mole-story">
+                            <h3>The Story</h3>
+                            <p>Mole ambar (amber) is our guardian mole - it's what we serve when someone needs comfort, when life feels heavy, when you need to be reminded that sweetness still exists. The color comes from slowly caramelizing corn masa until it becomes gold, then blending it with chocolate and dried fruits. This mole tastes like someone hugging you. We make it extra sweet for children, and for grandparents, and for anyone who's had a hard week.</p>
+                        </div>
+                        <div class="mole-ingredients">
+                            <h3>Key Ingredients</h3>
+                            <div class="mole-ingredient-tags">
+                                <span class="ingredient-tag">Caramelized Corn</span>
+                                <span class="ingredient-tag">Dark Chocolate</span>
+                                <span class="ingredient-tag">Raisins</span>
+                                <span class="ingredient-tag">Dates</span>
+                                <span class="ingredient-tag">Almonds</span>
+                                <span class="ingredient-tag">Pecans</span>
+                                <span class="ingredient-tag">Piloncillo</span>
+                                <span class="ingredient-tag">Vanilla</span>
+                            </div>
+                        </div>
+                        <div class="mole-serving">
+                            <p><strong>Served with:</strong> Chicken or turkey, with sweet rice and plantains, topped with toasted nuts and a dusting of cinnamon.</p>
+                        </div>
+                        <div class="mole-flavor-profile">
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Heat</span>
+                                <div class="flavor-fill" style="width: 20%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Sweet</span>
+                                <div class="flavor-fill" style="width: 90%;"></div>
+                            </div>
+                            <div class="flavor-bar">
+                                <span class="flavor-label">Complexity</span>
+                                <div class="flavor-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mole Tasting Note -->
+        <section class="mole-tasting-note">
+            <div class="container">
+                <div class="tasting-note-card reveal-up">
+                    <div class="tasting-note-icon">ð«</div>
+                    <h2>Complete the Experience</h2>
+                    <p>Visit our <a href="catering.html">Catering page</a> to book a Mole Tasting event. We serve all seven moles with various proteins, letting you explore the full spectrum of Oaxacan flavor. Perfect for celebrations, corporate events, or when you simply want to understand why we're obsessed with this ancient art.</p>
+                    <a href="catering.html" class="btn btn-glow">Book a Mole Tasting</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="oaxLogo-removebg-preview.png" alt="Oaxaca Restaurant Logo">
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="moles.html">Seven Moles</a>
+                <a href="catering.html">Catering</a>
+            </div>
+            <p class="footer-tagline">Authentic Oaxacan Cuisine Since 1985</p>
+            <p class="copyright">&copy; 2026 Oaxaca Restaurant. Made with hearts abuelita-sized.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="moles-script.js"></script>
+</body>
+</html>

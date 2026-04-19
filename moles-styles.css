@@ -1,0 +1,412 @@
+/* Seven Moles Page Styles */
+
+/* Moles Hero */
+.moles-hero {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text-light);
+    overflow: hidden;
+    padding: 2rem;
+}
+
+.moles-hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(26, 22, 20, 0.7), rgba(26, 22, 20, 0.8)),
+                radial-gradient(ellipse at center, var(--mole-negro) 0%, #0d0c0b 100%);
+    z-index: 0;
+}
+
+.moles-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+}
+
+.moles-subtitle {
+    display: block;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+}
+
+.moles-hero h1 {
+    font-size: 5rem;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+}
+
+.moles-hero-desc {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+.moles-scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: var(--text-light);
+    z-index: 2;
+}
+
+.moles-scroll-indicator span {
+    display: block;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.scroll-arrow {
+    font-size: 2rem;
+    color: var(--accent-color);
+    animation: moles-bounce 2s ease-in-out infinite;
+}
+
+@keyframes moles-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(15px); }
+}
+
+/* Moles Container */
+.moles-container {
+    padding-bottom: 4rem;
+}
+
+/* Mole Wheel Section */
+.mole-wheel-section {
+    padding: 4rem 2rem;
+    background: linear-gradient(180deg, var(--bg-light) 0%, #f5e6d3 100%);
+    overflow: hidden;
+}
+
+.mole-wheel {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 3rem auto 0;
+    border-radius: 50%;
+    background: var(--text-dark);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.wheel-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 180px;
+    height: 180px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    box-shadow: 0 0 40px rgba(0,0,0,0.2);
+}
+
+.wheel-title {
+    font-size: 1.5rem;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.wheel-subtitle {
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.wheel-segment {
+    position: absolute;
+    width: 50%;
+    height: 50%;
+    left: 50%;
+    top: 50%;
+    transform-origin: 0 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.wheel-segment:hover {
+    transform: scale(1.05);
+}
+
+.segment-color {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+    transform: rotate(calc(var(--angle) - 45deg)) skewY(calc(45deg - var(--angle)));
+}
+
+.segment-label {
+    position: absolute;
+    left: 30%;
+    top: 30%;
+    transform: rotate(calc(var(--angle) + 45deg));
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Mole Detail Cards */
+.mole-details {
+    padding: 2rem 0;
+}
+
+.mole-detail-card {
+    margin-bottom: 3rem;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.mole-detail-header {
+    padding: 3rem 2rem;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.nero-bg { background: linear-gradient(135deg, var(--mole-negro), #2a2522); }
+.rojo-bg { background: linear-gradient(135deg, var(--mole-rojo), #5a2828); }
+.coloradito-bg { background: linear-gradient(135deg, var(--mole-coloradito), #9a5a32); }
+.amarillo-bg { background: linear-gradient(135deg, var(--mole-amarillo), #aa8520); }
+.chichilo-bg { background: linear-gradient(135deg, var(--mole-chichilo), #2a3a3a); }
+.verde-bg { background: linear-gradient(135deg, var(--mole-verde), #3a4a2f); }
+.ambar-bg { background: linear-gradient(135deg, var(--mole-ambar), #cc9500); }
+
+.mole-number {
+    font-size: 4rem;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    opacity: 0.3;
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+}
+
+.mole-name {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.mole-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.mole-detail-body {
+    padding: 3rem 2rem;
+    background: white;
+}
+
+.mole-story,
+.mole-ingredients,
+.mole-serving {
+    margin-bottom: 2rem;
+}
+
+.mole-story h3,
+.mole-ingredients h3 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.mole-story p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #555;
+}
+
+.mole-ingredient-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.ingredient-tag {
+    background: var(--bg-light);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    border: 1px solid var(--accent-color);
+    transition: all 0.3s ease;
+}
+
+.ingredient-tag:hover {
+    background: var(--accent-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.mole-serving p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #666;
+    padding: 1.5rem;
+    background: var(--bg-light);
+    border-radius: 10px;
+    border-left: 4px solid var(--secondary-color);
+}
+
+/* Flavor Profile */
+.mole-flavor-profile {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #eee;
+}
+
+.flavor-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.flavor-label {
+    width: 100px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #666;
+}
+
+.flavor-fill {
+    flex: 1;
+    height: 8px;
+    background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+    border-radius: 4px;
+    position: relative;
+}
+
+.flavor-fill::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    background: var(--text-dark);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Mole Tasting Note */
+.mole-tasting-note {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, var(--secondary-color), var(--chili-red));
+}
+
+.tasting-note-card {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.tasting-note-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+}
+
+.tasting-note-card h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.tasting-note-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.tasting-note-card a {
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tasting-note-card a:hover {
+    color: var(--chili-red);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .moles-hero h1 {
+        font-size: 3rem;
+    }
+
+    .mole-wheel {
+        width: 350px;
+        height: 350px;
+    }
+
+    .wheel-center {
+        width: 130px;
+        height: 130px;
+    }
+
+    .wheel-title {
+        font-size: 1.1rem;
+    }
+
+    .mole-name {
+        font-size: 1.8rem;
+    }
+
+    .mole-number {
+        font-size: 2.5rem;
+    }
+
+    .mole-detail-body {
+        padding: 1.5rem;
+    }
+}
+
+/* Mole Image Overlay */
+.mole-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+    z-index: 0;
+}

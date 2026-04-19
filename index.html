@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oaxaca - Authentic Mexican Cuisine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="comal-loader">
+            <div class="fire-embers"></div>
+            <svg class="logo-svg" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="80" stroke="#D4AF37" stroke-width="3" fill="none" class="logo-ring"/>
+                <text x="100" y="110" text-anchor="middle" fill="#D4AF37" font-size="40" font-family="Cinzel" font-weight="700">OAXACA</text>
+            </svg>
+        </div>
+        <p class="loader-text">Preparing flavors from Oaxaca...</p>
+    </div>
+
+    <!-- Ambient Background Particles -->
+    <div class="particles" id="particles">
+        <span class="particle" style="--delay: 0s; --x: 10%; --y: 80%;"></span>
+        <span class="particle" style="--delay: 2s; --x: 85%; --y: 75%;"></span>
+        <span class="particle" style="--delay: 4s; --x: 30%; --y: 85%;"></span>
+        <span class="particle" style="--delay: 1s; --x: 70%; --y: 90%;"></span>
+        <span class="particle" style="--delay: 3s; --x: 50%; --y: 78%;"></span>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-bg"></div>
+                <img src="oaxLogo-removebg-preview.png" alt="Oaxaca Restaurant Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="moles.html">Seven Moles</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-video-wrapper">
+            <!-- VIDEO OPTION: Add your video here -->
+            <!-- Download from Pexels/Mixkit and save as 'hero-video.mp4' in this folder -->
+            <video class="hero-video" autoplay muted loop playsinline id="heroVideo">
+                <source src="hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="video-placeholder">
+                <div class="video-overlay"></div>
+                <div class="spice-particles">
+                    <span class="spice"></span>
+                    <span class="spice"></span>
+                    <span class="spice"></span>
+                    <span class="spice"></span>
+                    <span class="spice"></span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tagline reveal-text">
+                <span class="reveal-word" data-delay="0">From</span>
+                <span class="reveal-word" data-delay="100">Oaxaca</span>
+                <span class="reveal-word" data-delay="200">To</span>
+                <span class="reveal-word" data-delay="300">Your</span>
+                <span class="reveal-word" data-delay="400">Table</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="chili-decoration">🌶️</span>
+                Oaxaca
+                <span class="chili-decoration">🌶️</span>
+            </h1>
+            <p class="hero-description reveal-up">
+                Where ancient Zapotec traditions meet modern passion.
+                Every mole tells a story. Every tortilla is handmade.
+                Every bite transports you to the heart of southern Mexico.
+            </p>
+            <div class="hero-stats reveal-up">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="7">0</span>
+                    <span class="stat-label">Traditional Moles</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">Daily Tortillas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Generations</span>
+                </div>
+            </div>
+            <div class="hero-buttons reveal-up">
+                <a href="menu.html" class="btn btn-primary btn-glow">Explore Menu</a>
+                <a href="catering.html" class="btn btn-secondary">Book Catering</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to discover</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="moles-preview" class="moles-featured">
+        <div class="zapotec-pattern pattern-top"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">Our Heritage</span>
+                <h2>The Seven Moles of Oaxaca</h2>
+                <p class="section-description">
+                    Seven colors. Seven stories. One legendary tradition.
+                    Each mole takes days to perfect, blending 20+ ingredients into liquid art.
+                </p>
+                <a href="moles.html" class="btn btn-glow">Meet All Seven →</a>
+            </div>
+            <div class="moles-preview-grid">
+                <div class="mole-card reveal-scale" data-color="negro">
+                    
+                    <div class="mole-image-circle"><img src="mole-negro.jpg" alt="Mole Negro" class="mole-circle-img"></div>
+                    <div class="mole-info">
+                        <h3>Mole Negro</h3>
+                        <p>Deep, smoky, complex. Our signature with chilhuacle negro and chocolate.</p>
+                        <span class="mole-badge">Chef's Choice</span>
+                    </div>
+                </div>
+                <div class="mole-card reveal-scale" data-color="rojo">
+                    
+                    <div class="mole-image-circle"><img src="mole-rojo.jpg" alt="Mole Rojo" class="mole-circle-img"></div>
+                    <div class="mole-info">
+                        <h3>Mole Rojo</h3>
+                        <p>Warm and robust. Traditional chilies meet savory spices.</p>
+                    </div>
+                </div>
+                <div class="mole-card reveal-scale" data-color="coloradito">
+                    
+                    <div class="mole-image-circle"><img src="mole-enchiladas.jpg" alt="Mole Coloradito" class="mole-circle-img"></div>
+                    <div class="mole-info">
+                        <h3>Mole Coloradito</h3>
+                        <p>Golden sweetness. A perfect balance of spice and caramel notes.</p>
+                    </div>
+                </div>
+                <div class="mole-card reveal-scale" data-color="amarillo">
+                    
+                    <div class="mole-image-circle"><img src="mole-enchiladas.jpg" alt="Mole Amarillo" class="mole-circle-img"></div>
+                    <div class="mole-info">
+                        <h3>Mole Amarillo</h3>
+                        <p>Vibrant and earthy. Mountain herbs and chilhuacle amarillo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="zapotec-pattern pattern-bottom"></div>
+    </section>
+
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <div class="experience-grid">
+                <div class="experience-image reveal-left">
+                    <div class="image-frame">
+                        <!-- IMAGE OPTION: Replace emoji with real photo -->
+                        <!-- Save image as 'tamales.jpg' in this folder -->
+                        <img src="tamales.jpg" alt="Handmade tamales" class="dish-image" id="tamalesImg">
+                        <div class="image-placeholder cooking">
+                            <span class="emoji-icon">🫔</span>
+                            <span class="image-label">Handmade Tamales in Banana Leaves</span>
+                        </div>
+                        <div class="frame-border"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="badge-number">01</span>
+                        <span class="badge-text">Ancient Techniques</span>
+                    </div>
+                </div>
+                <div class="experience-content reveal-right">
+                    <span class="content-subtitle">How We Craft Magic</span>
+                    <h2>From Scratch, Every Single Day</h2>
+                    <div class="feature-list">
+                        <div class="feature-item reveal-up">
+                            <span class="feature-icon">🌽</span>
+                            <div class="feature-text">
+                                <strong>Massas Fresh Morning</strong>
+                                <p>We grind our own corn using traditional nixtamalization</p>
+                            </div>
+                        </div>
+                        <div class="feature-item reveal-up">
+                            <span class="feature-icon">🔥</span>
+                            <div class="feature-text">
+                                <strong>Chilies Fire-Roasted</strong>
+                                <p>Each pepper blistered over open flame for smoky depth</p>
+                            </div>
+                        </div>
+                        <div class="feature-item reveal-up">
+                            <span class="feature-icon">⏱️</span>
+                            <div class="feature-text">
+                                <strong>Moles Simmer Hours</strong>
+                                <p>Mole negro takes 6+ hours of careful stirring</p>
+                            </div>
+                        </div>
+                        <div class="feature-item reveal-up">
+                            <span class="feature-icon">👨‍🍳</span>
+                            <div class="feature-text">
+                                <strong>Family Recipes Guarded</strong>
+                                <p>Recipes passed down through three generations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="heritage-section">
+        <div class="zapotec-strip"></div>
+        <div class="container">
+            <div class="heritage-grid">
+                <div class="heritage-content reveal-up">
+                    <span class="heritage-subtitle">Nuestra Historia</span>
+                    <h2>Rooted in Oaxacan Soil</h2>
+                    <p class="heritage-intro">
+                        Our story begins in the misty mountains of Oaxaca, where maize has been cultivated for over 7,000 years. The recipes we serve today were perfected by ancestors who understood that food is love made visible.
+                    </p>
+                    <p class="heritage-body">
+                        Grandma Isabel would wake before dawn to grind corn on her metate. Her daughter, Mama Rosa, learned to stir mole without stopping for hours. Now we carry that torch forward—honoring every step, respecting every ingredient, cooking with the same fierce love that sustained our family through generations.
+                    </p>
+                    <p class="heritage-quote">
+                        "En Oaxaca, no cocinamos para comer. Cocinamos para recordar."
+                        <br><span>In Oaxaca, we don't cook to eat. We cook to remember.</span>
+                    </p>
+                    <a href="#contact" class="btn btn-primary">Meet Our Chef</a>
+                </div>
+                <div class="heritage-visual reveal-scale">
+                    <div class="heritage-card">
+                        <div class="mama-rosa-quote">
+                            <span class="quote-mark">"</span>
+                            <p>The mole knows when you're not concentrating. It tastes your heart in every spoon.</p>
+                            <span class="quote-author">— Mama Rosa (1952 - Present)</span>
+                        </div>
+                        <div class="heritage-ornament"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="zapotec-strip"></div>
+    </section>
+
+    <section id="taste" class="taste-section">
+        <div class="container">
+            <div class="section-header center reveal-up">
+                <span class="section-subtitle">What Awaits You</span>
+                <h2>Experience Authentic Oaxaca</h2>
+            </div>
+            <div class="taste-cards">
+                <div class="taste-card reveal-scale">
+                    <div class="card-emoji">🏠</div>
+                    <h3>Dine With Us</h3>
+                    <p>Ambiente cálido where the aroma of toasted chilies greets you. Family tables, festive energy, plates that arrive steaming with stories.</p>
+                    <a href="#contact" class="card-cta">Book a Table →</a>
+                </div>
+                <div class="taste-card reveal-scale">
+                    <div class="card-emoji">📦</div>
+                    <h3>Take Home</h3>
+                    <p>Catering-sized portions of our signature dishes. Mole negro by the quart. Tamales by the dozen. Dinner solved with authentic flavor.</p>
+                    <a href="menu.html" class="card-cta">Order Now →</a>
+                </div>
+                <div class="taste-card reveal-scale">
+                    <div class="card-emoji">🎉</div>
+                    <h3>Event Catering</h3>
+                    <p>Weddings, birthdays, corporate gatherings—we bring the full Oaxacan experience. Live tamal stations. Mole tasting bars. Memories made.</p>
+                    <a href="catering.html" class="card-cta">Start Planning →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote" class="quote-banner">
+        <div class="quote-content">
+            <span class="quote-icon">"</span>
+            <blockquote>
+                Best mole I've had outside Oaxaca. Actually—<strong>better</strong> than some places I've been.
+            </blockquote>
+            <cite>— Local Times Weekly ⭐⭐⭐⭐⭐</cite>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section dark">
+        <div class="zapotec-pattern pattern-bg"></div>
+        <div class="container">
+            <div class="section-header center reveal-up">
+                <span class="section-subtitle">Find Us</span>
+                <h2>Visit Oaxaca Today</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card reveal-up">
+                    <span class="contact-icon">📍</span>
+                    <h3>Location</h3>
+                    <p>123 Main Street<br>Oaxaca City, OAX 68000<br>Mexico</p>
+                </div>
+                <div class="contact-card reveal-up">
+                    <span class="contact-icon">🕐</span>
+                    <h3>Hours</h3>
+                    <p>Mon - Thu: 11am - 9pm<br>Fri - Sat: 11am - 10pm<br>Sunday: 12pm - 8pm</p>
+                </div>
+                <div class="contact-card reveal-up">
+                    <span class="contact-icon">📞</span>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:5551234567">(555) 123-4567</a></p>
+                    <p><a href="mailto:info@oaxacarestaurant.com">info@oaxacarestaurant.com</a></p>
+                </div>
+            </div>
+            <div class="hours-highlight reveal-up">
+                <div class="highlight-box">
+                    <span class="highlight-icon">🌮</span>
+                    <p><strong>Taco Tuesdays:</strong> $2 tacos all day | <strong>Weekend Mole Tasting:</strong> Friday 6pm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="oaxLogo-removebg-preview.png" alt="Oaxaca Restaurant Logo">
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="moles.html">Seven Moles</a>
+                <a href="catering.html">Catering</a>
+            </div>
+            <p class="footer-tagline">Authentic Oaxacan Cuisine Since 1985</p>
+            <p class="copyright">&copy; 2026 Oaxaca Restaurant. Made with hearts abuelita-sized.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

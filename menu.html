@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Oaxaca Restaurant</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="menu-styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+<div class="comal-loader">
+<div class="fire-embers"></div>
+<svg class="logo-svg" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="80" stroke="#D4AF37" stroke-width="3" fill="none" class="logo-ring"/>
+<text x="100" y="110" text-anchor="middle" fill="#D4AF37" font-size="40" font-family="Cinzel" font-weight="700">OAXACA</text>
+</svg>
+</div>
+<p class="loader-text">Preparing menu...</p>
+</div>
+
+<header>
+<nav>
+<div class="logo">
+<img src="oaxLogo-removebg-preview.png" alt="Oaxaca Restaurant Logo">
+<div class="logo-bg"></div>
+</div>
+<ul class="nav-links">
+<li><a href="index.html#home">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="moles.html">Seven Moles</a></li>
+<li><a href="catering.html">Catering</a></li>
+<li><a href="index.html#story">Our Story</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+<button class="mobile-menu-btn" id="mobileMenuBtn">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</nav>
+</header>
+
+<section class="menu-hero">
+<div class="menu-hero-content">
+<h1>Our Menu</h1>
+<p>Authentic Oaxacan Cuisine</p>
+</div>
+</section>
+
+<main class="menu-container">
+
+<!-- Tacos -->
+<section class="menu-section">
+<h2><span class="section-icon">🌮</span> Tacos</h2>
+<p class="section-note">Cilantro, onions, & hot salsa, on corn tortillas</p>
+<div class="menu-grid">
+<div class="menu-item">
+<div class="item-header">
+<h3>Tinga de Pollo</h3>
+<span class="price">$6.00</span>
+</div>
+<p class="item-description">Shredded chicken</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Chorizo / Carnitas / Pastor</h3>
+<span class="price">$6.50</span>
+</div>
+<p class="item-description">Fried pork / Marinated pork</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Carne Asada</h3>
+<span class="price">$7.00</span>
+</div>
+<p class="item-description">Ground beef / Shredded beef</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Shrimp Tacos</h3>
+<span class="price">$8.00</span>
+</div>
+<p class="item-description">Fresh shrimp</p>
+</div>
+</div>
+<p class="order-note">Also available in orders of 4 for double price</p>
+</section>
+
+<!-- Burritos & Tortas -->
+<section class="menu-section">
+<h2><span class="section-icon">🌯</span> Burritos & Tortas</h2>
+<div class="menu-grid">
+<div class="menu-item">
+<div class="item-header">
+<h3>Burrito</h3>
+<span class="price">$13.00</span>
+</div>
+<p class="item-description">Rice, hot salsa, cheese, sour cream, black or pinto beans, & choice of meat (+$3 for steak or shrimp)</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Torta</h3>
+<span class="price">$11.00</span>
+</div>
+<p class="item-description">Cheese, lettuce, tomatoes, avocado, jalapeño, mayonnaise, pinto beans, & choice of meat (+$3 for steak or shrimp)</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Quesadilla</h3>
+<span class="price">$11.00</span>
+</div>
+<p class="item-description">Spinach, vegetables, or choice of meat (+$3 for steak or shrimp)</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>California Burrito</h3>
+<span class="price">$18.00</span>
+</div>
+<p class="item-description">Steak, fries, guacamole, cheese, pico de gallo, & hot salsa</p>
+<span class="badge">Chef's Special</span>
+</div>
+</div>
+</section>
+
+<!-- Breakfast -->
+<section class="menu-section">
+<h2><span class="section-icon">🍳</span> Breakfast</h2>
+<p class="section-note">Served only 10 AM - Noon</p>
+<div class="menu-grid">
+<div class="menu-item">
+<div class="item-header">
+<h3>Breakfast Burrito</h3>
+<span class="price">$10.00</span>
+</div>
+<p class="item-description">Cheese, eggs, hot salsa, & your choice of chorizo, Mexicana, or ham</p>
+</div>
+</div>
+</section>
+
+<!-- Dinners -->
+<section class="menu-section">
+<h2><span class="section-icon">🍽️</span> Dinners</h2>
+<div class="menu-grid">
+<div class="menu-item highlight">
+<div class="item-header">
+<h3>Enchilada Dinner</h3>
+<span class="price">$16.00</span>
+</div>
+<p class="item-description">Shredded chicken or ground beef served with rice & black or pinto beans</p>
+</div>
+
+<div class="menu-item highlight">
+<div class="item-header">
+<h3>Grilled Chicken Fajita Dinner</h3>
+<span class="price">$16.00</span>
+</div>
+<p class="item-description">Flour or corn tortillas, served with rice & black or pinto beans</p>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Tlayudas</h3>
+<span class="price">$18.00</span>
+</div>
+<p class="item-description">Black bean spread, Oaxaca cheese, cabbage, choice of meat, & side of avocado salsa</p>
+</div>
+
+<div class="menu-item highlight">
+<div class="item-header">
+<h3>Chicken Mole</h3>
+<span class="price">$16.00</span>
+</div>
+<p class="item-description">Chicken breast, mole sauce, rice, black or pinto beans, & side of corn or flour tortillas</p>
+<span class="badge">Chef's Special</span>
+</div>
+</div>
+</section>
+
+<!-- Salsas & Sides -->
+<section class="menu-section">
+<h2><span class="section-icon">🥗</span> Salsas & Sides</h2>
+<div class="menu-grid">
+<div class="menu-item">
+<div class="item-header">
+<h3>Salsa Verde</h3>
+<span class="price">$2.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Avocado Salsa</h3>
+<span class="price">$3.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Hot Salsa</h3>
+<span class="price">$2.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Mild Salsa</h3>
+<span class="price">$1.75</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Guacamole (Small/Large)</h3>
+<span class="price">$4.00 / $8.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Pico de Gallo</h3>
+<span class="price">$2.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Chips (Small/Large)</h3>
+<span class="price">$1.00 / $3.50</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Rice</h3>
+<span class="price">$3.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Beans (Pinto or Black)</h3>
+<span class="price">$3.00</span>
+</div>
+</div>
+
+<div class="menu-item">
+<div class="item-header">
+<h3>Churro</h3>
+<span class="price">$2.50</span>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="contact-section dark">
+<div class="container">
+<div class="contact-grid">
+<div class="contact-card">
+<span class="contact-icon">📍</span>
+<h3>Location</h3>
+<p>1985 E Wattles Rd<br>Troy, MI 48085</p>
+</div>
+<div class="contact-card">
+<span class="contact-icon">🕐</span>
+<h3>Hours</h3>
+<p>Mon - Sat: 10 AM - 8 PM<br>Sunday: Closed</p>
+</div>
+<div class="contact-card">
+<span class="contact-icon">📞</span>
+<h3>Contact</h3>
+<p><a href="tel:2485280462">(248) 528-0462</a></p>
+<p><a href="mailto:troy.oaxaca@gmail.com">troy.oaxaca@gmail.com</a></p>
+</div>
+</div>
+</div>
+</footer>
+
+<footer>
+<div class="container">
+<p>&copy; 2026 Oaxaca Restaurant. All rights reserved.</p>
+<p>www.oaxacatroy.com</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
